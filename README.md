@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Khalil Bartolay 👋
 
-<!--
-**reinfection/reinfection** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Associate in Computer Technology (ACT) student based in the Philippines, focused on PHP/MySQL web development and server administration.
 
-Here are some ideas to get you started:
+### Featured Project
+- **[Bartolay Mart](https://github.com/reinfection/bartolay-mart):** A role-based inventory and user management system built with PHP, MySQL, and custom CSS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Experience
+- **Former Server Administrator — Felan SMP (March 2022 – November 2023):** Handled plugin configuration, server optimization, and community maintenance.
+
+### Links
+- **Gravatar:** [https://gravatar.com](https://gravatar.com/khalilbartolay)
+- 
