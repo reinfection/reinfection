@@ -10,4 +10,4 @@ I'm an Associate in Computer Technology (ACT) student based in the Philippines, 
 
 ### Links
 - **Gravatar:** [https://gravatar.com](https://gravatar.com/khalilbartolay)
-- 
+- - **Dev.to:** [https://dev.to](https://dev.to/reinfection)
