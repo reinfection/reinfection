@@ -7,7 +7,3 @@ I'm an Associate in Computer Technology (ACT) student based in the Philippines, 
 
 ### Experience
 - **Former Server Administrator — Felan SMP (March 2022 – November 2023):** Handled plugin configuration, server optimization, and community maintenance.
-
-### Links
-- **Gravatar:** [https://gravatar.com](https://gravatar.com/khalilbartolay)
-- **Dev.to:** [https://dev.to](https://dev.to/reinfection)
